@@ -1,0 +1,26 @@
+Team project presentation and assessment
+
+Saturday, 12 December 2026
+
+Present how your team moved from an initial problem and idea in Week 1 to a concept informed by customer discovery in Week 2. The central question is What did you learn from users, and how did it change what you propose?
+
+Suggested format: 8-10 minutes per team, followed by 4-6 minutes of questions. Use up to 8-10 main slides. All team members should contribute to the presentation or Q&A. Bring readable copies of your Idea Sketch Pad, Lean Canvas, and Value Proposition Canvas as backup slides. In the main presentation, highlight the entries that explain your decisions.
+Recommended Presentation Structure
+Slide 	What to present
+1. Problem and target user 	Open with your revised problem statement. Who experiences the problem, when does it occur, and why does it matter? Explain what users do today to manage it. Identify the main stakeholder if someone else buys, approves, or implements the solution.
+2. Customer discovery and evidence 	Briefly explain whom you interviewed or observed and how you gathered evidence. Share two or three findings, including one that surprised you or challenged an assumption. Show how a finding changed your problem statement, target segment, or concept. Identify important claims that still need testing.
+3. Personas and Jobs-to-be-Done 	Summarize your 2–3 evidence-based personas and their Jobs-to-be-Done. Focus on the primary persona and the task they are trying to accomplish. Identify the most important pain or desired gain for that user.
+4. Selected concept and Idea Sketch Pad 	Use the sketch or storyboard to show how the solution would work. Briefly explain why you chose it over the other concepts you considered. Identify the technology that enables it, what inputs it needs, and how it improves on the current workaround.
+5. Value Proposition Canvas 	Show how specific features address the primary persona’s jobs, pains, and gains. Walk us through one clear link from a customer finding to a design choice.
+6. Lean Canvas 	Explain who will adopt the solution, who will pay or fund it, and how you will reach and deliver it to users. Highlight the most important cost, revenue or value assumption, a success metric, and any critical resource or partner. For an internal innovation, explain who would sponsor it and what operational benefit would justify the investment.
+7. What changed and what you will test next 	Show one concrete before-and-after change from your initial Idea Sketch Pad or canvas. Name the most important remaining assumption and propose a realistic test. Specify whom you would test with, what you would observe, and what result would make you proceed, revise, or pause.
+Assessment rubric | 100 points
+Criterion 	Points 	What earns full marks
+Problem definition and stakeholder understanding 	15 	The team identifies a specific user, situation, and consequence. It explains the current workaround and distinguishes the user from the buyer or decision-maker where relevant.
+Customer discovery and use of evidence 	20 	The team explains how it collected relevant evidence and connects findings to its decisions. It distinguishes what it observed from what it inferred and acknowledges important limits or contradictory findings.
+Personas, Jobs-to-be-Done, and value proposition 	20 	The personas and jobs reflect discovery evidence. The Value Proposition Canvas shows how the concept addresses the priority user’s most important jobs, pains, and gains.
+Concept selection, Idea Sketch Pad, and role of technology 	15 	The sketch makes the concept easy to understand. The team explains why it selected this concept and what its technology needs to work, with a clear comparison to the current workaround.
+Lean Canvas and viability 	15 	The canvas presents a coherent approach to adoption, channels, funding or revenue, costs, and success measures. Its assumptions fit the selected user and value proposition.
+Learning, iteration, and next test 	10 	The team traces a meaningful change to evidence and proposes a feasible test with a clear decision criterion.
+Presentation and Q&A 	5 	The presentation is clear, stays within the time limit, and the team answers questions using its evidence and reasoning.
+Total 	100 	 
